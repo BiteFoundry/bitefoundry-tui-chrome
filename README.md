@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Moved to [BiteFoundry/bitefoundry-kit](https://github.com/BiteFoundry/bitefoundry-kit)** (archived read-only to preserve historical Cargo.lock commit SHA reproducibility).
+
 # bitefoundry-tui-chrome
 
 Shared leaf TUI chrome, Korean 2-beolsik IME normalizer, CJK-safe modal guards, and panic-safe DEC 2026 terminal lifecycle primitives for BiteFoundry TUI applications.
